@@ -40,7 +40,7 @@ def test_standard_laedt_ohne_fehler_und_ohne_fehlerverdikt():
         "🔬 1: Ein Wurf oder ein Verfahren?", "🔬 2: Welche Reihenfolge?", "🔬 3: 128 statt 2^100 Würfe",
         "🔬 4: Erst ziehen, dann löschen"]
     assert "🚧 Wo die Annahmen enden" in [s.value for s in at.subheader]
-    assert [e.label for e in at.expander] == ["So funktioniert das Festlegen", "📐 Mathematische Formulierung"]
+    assert [e.label for e in at.expander] == ["💬 In einfachen Worten", "So funktioniert das Festlegen", "📐 Mathematische Formulierung"]
     assert [t.label for t in at.tabs] == ["Kleiner Stichprobenraum", "Erst ziehen, dann löschen"]
     page = "\n".join(m.value for m in at.markdown)
     assert C.LEITFRAGEN in page

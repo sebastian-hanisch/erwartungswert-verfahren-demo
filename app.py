@@ -93,6 +93,19 @@ Alle Graphen sind ausgedacht (Zufallsgraphen, Gitter, gebaute Beispiele). Weiter
 """
 )
 
+# erklaerseite:einfach:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/muenzwurf-zum-verfahren-erklaert.json, nicht von Hand ändern)
+with st.expander("💬 In einfachen Worten"):
+    st.markdown(
+        """
+Jeder Punkt eines Netzes bekommt eine von zwei Seiten, und gezählt werden die Linien zwischen verschiedenen Seiten. Würfelt man jede Seite, ist im **Erwartungswert** die Hälfte aller Linien dabei. Ein einzelner Wurf kann darunter liegen.
+
+Wer die Punkte nacheinander auf die Seite setzt, auf der weniger ihrer schon gesetzten Nachbarn sind, erreicht sicher **mindestens die Hälfte**, in jeder Reihenfolge und mit jeder Regel bei Gleichstand. Wie viel darüber herauskommt, legt das nicht fest. Das kann an der Reihenfolge und an der Regel hängen, und manche anderen Verfahren kommen weiter. Alle Netze sind ausgedacht.
+
+[Ausführlich und verständlich erklärt, mit Fachteil](https://sebastianhanisch.net/muenzwurf-zum-verfahren-erklaert.html)
+        """
+    )
+# erklaerseite:einfach:end
+
 with st.expander("So funktioniert das Festlegen", expanded=True):
     st.markdown(
         """
@@ -396,6 +409,23 @@ st.markdown(
 st.markdown("---")
 
 with st.expander("📐 Mathematische Formulierung"):
+    # erklaerseite:lesehilfe:start (erzeugt von tools/set_demo_explainer.py (Website-Repo) aus tools/content/explainers/muenzwurf-zum-verfahren-erklaert.json, nicht von Hand ändern)
+    st.markdown(
+        r"""
+**Lesehilfe.** Gegeben ist ein ungerichteter Graph ohne Gewichte. Gesucht ist eine Aufteilung der Knoten in zwei Seiten, bei der möglichst viele Kanten zwischen den Seiten verlaufen. Das Festlegen Knoten für Knoten sichert davon mindestens die Hälfte aller Kanten, nicht das Maximum.
+
+| Symbol | Bedeutung |
+|---|---|
+| $n$, $m$ | Zahl der Knoten und der Kanten |
+| $x_v$ | Seite des Knotens $v$ ($0$ oder $1$) |
+| $F$ | schon festgelegte Knoten |
+| $c_0(v)$, $c_1(v)$ | Nachbarn von $v$ in $F$ auf Seite $0$ bzw. $1$ |
+| $q_v$ | Werte der Löschmethode: $p$ offen, $1$ genommen, $0$ verworfen |
+
+[Schritt für Schritt erklärt, mit Herleitung und Literatur](https://sebastianhanisch.net/muenzwurf-zum-verfahren-erklaert.html#fachleute)
+        """
+    )
+    # erklaerseite:lesehilfe:end
     st.markdown(
         r"""
 **Lesehilfe.** Gegeben ist ein ungerichteter Graph ohne Gewichte; gesucht ist eine Aufteilung der Knoten in zwei Seiten mit möglichst vielen Kanten zwischen den Seiten.
