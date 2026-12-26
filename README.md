@@ -350,9 +350,12 @@ Größte Rechnungen je Teil (gezählt); Laufzeiten sind Richtwerte von einem Ent
 |---|---|---|
 | Gierige Max-Cut-Verfahren SG, SG1 bis SG3; Beweis der Hälfte des Kantengewichts bei beliebiger Knotenfolge (nichtnegative Gewichte); SG3 wählt den Knoten mit größtem Betrag der Differenz und startet an der schwersten Kante oder an einem Knoten | Wang, Wu, Zuo, [arXiv 2312.10895](https://arxiv.org/abs/2312.10895) | die Stellen dazu im Volltext (Textauszug) |
 | Zuschreibung SG3 an Kahruman, Kolotoglu, Butenko, Hicks (2007), SG an Sahni und Gonzalez (1976) | Literaturangaben derselben Arbeit | Originale nicht gelesen |
-| Derandomisieren als Dekodierschritt eines neuronalen Verfahrens | Karalias, Loukas, [arXiv 2006.10643](https://arxiv.org/abs/2006.10643) | nur Kurzfassung |
+| Derandomisieren als Dekodierschritt eines neuronalen Verfahrens, am größten Schnitt eingeführt | Karalias, Loukas, [arXiv 2006.10643](https://arxiv.org/abs/2006.10643) | Einleitung und Abschnitte dazu im Volltext |
+| Methode der bedingten Erwartungswerte; das Gierverfahren in fester Reihenfolge (dort Sahni und Gonzalez zugeschrieben); ein Wurf schneidet im Erwartungswert die Hälfte | Williamson, Shmoys, [The Design of Approximation Algorithms](https://www.designofapproxalgs.com/) | Satz 5.3, Abschnitt 5.2, Übung 5.2, Anmerkungen zu Kapitel 5, Satz 6.9 (0,878) |
+| Die Mindestgrad-Gier erreicht Σ 1/(deg v + 1) (Wei 1981) | Sakai, Togasaki, Yamazaki, [RIMS Kôkyûroku 1093 (1999), 45–50](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/9f3fee68-86c7-4bba-a2c9-a0054832ef0a/content) | Abschnitt 3; Wei (1981) selbst nicht gelesen |
+| Name Caro-Wei-Schranke | Joret, Petit, [arXiv 2403.17568](https://arxiv.org/abs/2403.17568) | Einleitung |
 
-Die übrigen Sätze (bedingte Erwartung, paarweise unabhängige Bits, Löschmethode, Caro und Wei) sind Lehrbuchstoff; hier keine Neuheitsaussage. Zur Gleichstandsregel, zur Varianzformel des kleinen Raums, zur Seitenregel bei der adaptiven Folge und zur Reihenfolge bei der Löschmethode wurde nicht in der Literatur gesucht.
+Die Aussagen zu den paarweise unabhängigen Bits und zur Löschmethode begründen der Formelteil der App und die Tests (`test_bits_paarweise_unabhaengig`, `test_loeschen_ganzzahlig_gegen_brueche_und_loescht_nie`); hier keine Neuheitsaussage. Zur Gleichstandsregel, zur Varianzformel des kleinen Raums, zur Seitenregel bei der adaptiven Folge und zur Reihenfolge bei der Löschmethode wurde nicht in der Literatur gesucht.
 
 ## Lokal ausführen
 

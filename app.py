@@ -418,7 +418,7 @@ $$\mathbb{E}[\mathrm{cut}] = \frac{m}{2}, \qquad \mathrm{Var}[\mathrm{cut}] = \f
 
 **Bedingte Erwartung.** Mit den Festlegungen auf $F$ gilt
 
-$$\mathbb{E}[\mathrm{cut} \mid x_F] = \sum_{\{u,v\} \subseteq F} [x_u \ne x_v] + \frac{1}{2}\,\bigl\lvert \{ e \in E : e \not\subseteq F \}\bigr\rvert.$$
+$$\mathbb{E}[\mathrm{cut} \mid x_F] = \sum_{\{u,v\} \in E,\ \{u,v\} \subseteq F} [x_u \ne x_v] + \frac{1}{2}\,\bigl\lvert \{ e \in E : e \not\subseteq F \}\bigr\rvert.$$
 
 Setzt man $v$ auf die Seite mit weniger gesetzten Nachbarn, steigt dieser Wert um $\tfrac12 \lvert c_0(v) - c_1(v)\rvert$. Nach $n$ Schritten folgt, für **jede** Reihenfolge (auch eine während des Laufs gewählte) und jede Wahl bei $c_0 = c_1$:
 
@@ -438,9 +438,9 @@ $$\mathrm{Var}_r[\mathrm{cut}] = \frac14 \sum_{d} c_d^2.$$
 
 $$\mathbb{E}\bigl[\lvert S\rvert - \lvert E(S)\rvert\bigr] = np - mp^2 = \frac{n^2}{4m}.$$
 
-Derandomisiert hält man $\Phi(q) = \sum_v q_v - \sum_{\{u,v\} \in E} q_u q_v$: $v$ wird genommen, wenn $\sum_{u \in N(v)} q_u < 1$, verworfen, wenn die Summe $> 1$; bei genau 1 sind beide Wahlen erlaubt. Mit dieser Regel (bei Gleichstand nur nehmen, wenn kein Nachbar gewählt ist) wird **nie gelöscht**: Ein Nachbar eines Gewählten hat Summe $\ge 1$. In der Folge „kleinster Restgrad zuerst“ ist das die Mindestgrad-Gier mit der Schwelle: nicht nehmen, wenn der Restgrad $\ge 2m/n$ ist (bei „nehmen“: $> 2m/n$). Eine andere Beweistechnik gibt die stärkere Zusage von Caro und Wei, $\sum_v 1/(\deg v + 1)$; die Mindestgrad-Gier erreicht sie.
+Derandomisiert hält man $\Phi(q) = \sum_v q_v - \sum_{\{u,v\} \in E} q_u q_v$: $v$ wird genommen, wenn $\sum_{u \in N(v)} q_u < 1$, verworfen, wenn die Summe $> 1$; bei genau 1 sind beide Wahlen erlaubt. Mit dieser Regel (bei Gleichstand nur nehmen, wenn kein Nachbar gewählt ist) wird **nie gelöscht**: Ein Nachbar eines Gewählten hat Summe $\ge 1$. In der Folge „kleinster Restgrad zuerst“ ist das die Mindestgrad-Gier mit der Schwelle: nicht nehmen, wenn der Restgrad $\ge 2m/n$ ist (bei „nehmen“: $> 2m/n$). Eine andere Beweistechnik gibt die stärkere Caro-Wei-Schranke $\sum_v 1/(\deg v + 1)$; die Mindestgrad-Gier erreicht sie.
 
-**Quellen.** Gierige Max-Cut-Verfahren mit Beweis der Hälfte bei beliebiger Knotenfolge (SG) und die Auswahlregel „größtes |Differenz|“ (SG3): Wang, Wu, Zuo, [arXiv 2312.10895](https://arxiv.org/abs/2312.10895) (Stellen gelesen; die dort genannten Originalarbeiten nicht). Die adaptive Folge hier benutzt die Auswahlregel von SG3 (Start und Gleichstände weichen ab), das Verfahren selbst ist SG. Derandomisieren als Dekodierschritt eines neuronalen Verfahrens: Karalias, Loukas, [Erdős Goes Neural](https://arxiv.org/abs/2006.10643) (nur Kurzfassung gelesen).
+**Quellen.** Methode der bedingten Erwartungswerte und das Gierverfahren in fester Reihenfolge: Williamson, Shmoys, [The Design of Approximation Algorithms](https://www.designofapproxalgs.com/) (Abschnitt 5.2, Übung 5.2, dort Sahni und Gonzalez zugeschrieben; Satz 6.9 für die 0,878-Zusage). Gierige Max-Cut-Verfahren mit Beweis der Hälfte bei beliebiger Knotenfolge (SG) und die Auswahlregel „größtes |Differenz|“ (SG3): Wang, Wu, Zuo, [arXiv 2312.10895](https://arxiv.org/abs/2312.10895) (Stellen gelesen; die dort genannten Originalarbeiten nicht). Die adaptive Folge hier benutzt die Auswahlregel von SG3 (Start und Gleichstände weichen ab), das Verfahren selbst ist SG. Derandomisieren als Dekodierschritt eines neuronalen Verfahrens (dort am größten Schnitt eingeführt): Karalias, Loukas, [Erdős Goes Neural](https://arxiv.org/abs/2006.10643). Mindestgrad-Gier und die Schranke $\sum_v 1/(\deg v + 1)$: Wei (1981), zitiert nach Sakai, Togasaki, Yamazaki, [On greedy algorithms for maximum weighted independent set problem](https://repository.kulib.kyoto-u.ac.jp/server/api/core/bitstreams/9f3fee68-86c7-4bba-a2c9-a0054832ef0a/content) (RIMS Kôkyûroku 1093, 1999).
         """
     )
 
